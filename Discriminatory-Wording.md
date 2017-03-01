@@ -1,40 +1,43 @@
+# Potentially Discriminatory Words and Phrases
 
 Source:
 http://www.mass.gov/ago/consumer-resources/your-rights/civil-rights/housing/housing-discrimination.html
 
-### Race
+### 1 Race
 African, American Indian, Asian, Black, Blacks, blind, no blind, Caucasian, caucasian only, Chinese, colored
 
-### Religions
+### 2 Religions
 christianity, christian, islam, muslim, catholicism, catholic, hinduism, hindu, buddhism, buddhist, sikhism, sikh, seventh-day adventists, latter day saints, mormonism, mormon, judaism, jewish, jew, church, 
 
-### Sex
+### 3 Sex
 male, female, transgender
 
-### Age
+### 4 Age
 old, young, college, adult community*, adult living*, adults only*, adult park*, empty nester
 
-### Handicap/Disability
+### 5 Handicap/Disability
 disabled, handicapped, able-bodied, agile, crippled, no crippled, deaf, no deaf, disabled, not suitable for
 
-### Marital Status
+### 6 Marital Status
 single, married, couple
 
-### Sexual orientation
+### 7 Sexual orientation
 gay, straight, bisexual, AIDS
 
-### Children
+### 8 Children
 no children, child, empty nester
 child(ren), (number of)
 
-### Public Assistance
+### 9 Public Assistance
 section 8, section eight, public assistance
 
-### Lead Paint
+### 10 Lead Paint
 lead paint
 
-### Veteran Status
+### 11 Veteran Status
 veteran, military
+
+# Other Possibly Relevant Words and Phrases
 
 ### Miscellaneous / Unsure
 no alcoholics, board approval required, not suitable for, drinker, drinker(s), employed, 
