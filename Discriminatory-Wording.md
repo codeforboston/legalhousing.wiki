@@ -37,8 +37,10 @@ veteran, military
 
 
 Words and Phrases
+
 Current collection of “Discriminatory Words and Phrases”
 From nynewspapers.com (See: http://nynewspapers.com/wp-content/uploads/2014/05/FairHousingTerms.pdf)
+
 AVOID
 able-bodied
 adult community*
@@ -202,7 +204,9 @@ traditional
 two people
 walking distance to…
 woman, women only
+
 From ohrc.on.ca (See: http://www.ohrc.on.ca/en/policy-human-rights-and-rental-housing/v-identifying-discrimination-rental-housing)
+
 **building is:**
 * “adults only”
 * “adult lifestyle”
@@ -210,13 +214,16 @@ From ohrc.on.ca (See: http://www.ohrc.on.ca/en/policy-human-rights-and-rental-ho
 * “suitable for a single person or couple”
 * “working people only”
 * “professionals only.”
+
 Discriminatory advertising that targets households with children may be more subtle. Where a landlord is attempting to discourage or deny applications from families with children, they may use specific euphemisms in their advertising.
+
 * **Statements that a building is:**
 * a “quiet building”[140]
 * “not soundproof”
 * “geared to young professionals”
 Relevant Overviews and Explanations
 Good guidance and explanatory resources describing housing discrimination rules, requirements and various practices:
+
 What Is Housing Discrimination?
 From: http://www.civilrights.org/fairhousing/laws/housing-discrimination.html
 Housing discrimination is a pervasive problem nationwide. It is also severely under-reported. The U.S. Department of Housing and Urban Development (HUD) estimates that more than two million instances of housing discrimination occur each year, but fewer than one percent are reported.
@@ -256,7 +263,9 @@ Google Searches to Monitor:
 * https://www.google.com/search?rlz=1C5CHFA_enUS712US712&espv=2&biw=1408&bih=631&q=boston+housing+dataset+download&sa=X&ved=0ahUKEwi9m-fh6-DQAhVKySYKHb__CbkQ1QIIeSgE#q=fair+housing+apartment+description+download
 * https://www.google.com/webhp?sourceid=chrome-instant&rlz=1C5CHFA_enUS712US712&ion=1&espv=2&ie=UTF-8#q=evidence%20of%20descrimination%20of%20in%20listings%20descriptions%20housing%20apartment
 * https://www.google.com/webhp?sourceid=chrome-instant&rlz=1C5CHFA_enUS712US712&ion=1&espv=2&ie=UTF-8#q=housing%20description%20words%20descrimination
+
 Data collection tools, tricks and techniques:
+
 CRAIG’S LIST:
 ​
 Here is the final example for syntax to use when retrieving data from Craig’s List via manual http calls: https://boston.craigslist.org/search/gbs/abo?format=rss&query=%22no%20students%22
