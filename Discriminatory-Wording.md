@@ -76,7 +76,7 @@ not suitable for, must be, board approval, required, must comply with
 
 # Relevant Links:
 
-* Online database of housing listings: https://legalhousing.herokuapp.com/listings
-
+* Online database of some starter housing listings: https://legalhousing.herokuapp.com/listings
+* Some starter housing listing data in JSON format: https://drive.google.com/file/d/0B-QW_ZC5eZ4-NndFQ1N6eG1UbkU/view
 * **Potential Data Science Approaches to This Project**: https://computationallaw.org/applied-legal-analytic-rapid-prototyping-dbeb4752067b#.jem7crv5u
 
