@@ -4,6 +4,7 @@ Source:
 http://www.mass.gov/ago/consumer-resources/your-rights/civil-rights/housing/housing-discrimination.html
 
 ### 1 Race
+
 African, American Indian, Asian, Black, Blacks, blind, no blind, Caucasian, caucasian only, Chinese, colored
 {race:[African, American Indian, Asian, Black, Blacks, blind, no blind, Caucasian, caucasian only, Chinese, colored],
 Religions:[christianity, christian, islam, muslim, catholicism, catholic, hinduism, hindu, buddhism, buddhist, sikhism, sikh, seventh-day adventists, latter day saints, mormonism, mormon, judaism, jewish, jew, church]}
