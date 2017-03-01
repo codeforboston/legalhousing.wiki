@@ -6,7 +6,7 @@ http://www.mass.gov/ago/consumer-resources/your-rights/civil-rights/housing/hous
 ### 1 Race
 
 African, American Indian, Asian, Black, Blacks, blind, no blind, Caucasian, caucasian only, Chinese, colored
-{race:[African, American Indian, Asian, Black, Blacks, blind, no blind, Caucasian, caucasian only, Chinese, colored],
+,
 Religions:[christianity, christian, islam, muslim, catholicism, catholic, hinduism, hindu, buddhism, buddhist, sikhism, sikh, seventh-day adventists, latter day saints, mormonism, mormon, judaism, jewish, jew, church]}
 
 ### 2 Religions
@@ -349,3 +349,7 @@ under a federal, state or local government program, or;
 2) It is occupied solely by persons who are 62 or older, or;
 3) It houses at least one person who is 55 or older in at least 80% of the occupied units, and adheres
 to a policy that demonstrates an intent to house persons who are 55 or older.
+
+# Potential JSON Dictionary Structure
+
+{race:[African, American Indian, Asian, Black, Blacks, blind, no blind, Caucasian, caucasian only, Chinese, colored]}
