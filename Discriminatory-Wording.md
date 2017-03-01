@@ -3,28 +3,29 @@ Source:
 http://www.mass.gov/ago/consumer-resources/your-rights/civil-rights/housing/housing-discrimination.html
 
 ### Race
-African, 
+African, American Indian, Asian, Black, Blacks, blind, no blind, Caucasian, caucasian only, Chinese, colored
 
 ### Religions
-christianity, christian, islam, muslim, catholicism, catholic, hinduism, hindu, buddhism, buddhist, sikhism, sikh, seventh-day adventists, latter day saints, mormonism, mormon, judaism, jewish, jew
+christianity, christian, islam, muslim, catholicism, catholic, hinduism, hindu, buddhism, buddhist, sikhism, sikh, seventh-day adventists, latter day saints, mormonism, mormon, judaism, jewish, jew, church, 
 
 ### Sex
 male, female, transgender
 
 ### Age
-old, young, college, adult community*, adult living*, adults only*, adult park*
+old, young, college, adult community*, adult living*, adults only*, adult park*, empty nester
 
 ### Handicap/Disability
-disabled, handicapped, able-bodied 
+disabled, handicapped, able-bodied, agile, crippled, no crippled, deaf, no deaf, disabled, not suitable for
 
 ### Marital Status
 single, married, couple
 
 ### Sexual orientation
-gay, straight, bisexual
+gay, straight, bisexual, AIDS
 
 ### Children
-no children
+no children, child, empty nester
+child(ren), (number of)
 
 ### Public Assistance
 section 8, section eight, public assistance
@@ -35,6 +36,11 @@ lead paint
 ### Veteran Status
 veteran, military
 
+### Miscellaneous / Unsure
+no alcoholics, board approval required, not suitable for, drinker, drinker(s), employed, 
+
+#### Phrases
+not suitable for, must be, board approval
 
 ---------
 
