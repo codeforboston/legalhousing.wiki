@@ -1,5 +1,5 @@
 
-Here are some keywords that I brainstormed from the MA website that has lots of discriminatory topics:
+Source:
 http://www.mass.gov/ago/consumer-resources/your-rights/civil-rights/housing/housing-discrimination.html
 
 ### Religions
