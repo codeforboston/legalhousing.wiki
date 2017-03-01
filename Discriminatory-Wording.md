@@ -2,6 +2,9 @@
 Source:
 http://www.mass.gov/ago/consumer-resources/your-rights/civil-rights/housing/housing-discrimination.html
 
+### Race
+African, 
+
 ### Religions
 christianity, christian, islam, muslim, catholicism, catholic, hinduism, hindu, buddhism, buddhist, sikhism, sikh, seventh-day adventists, latter day saints, mormonism, mormon, judaism, jewish, jew
 
@@ -9,10 +12,10 @@ christianity, christian, islam, muslim, catholicism, catholic, hinduism, hindu, 
 male, female, transgender
 
 ### Age
-old, young, college
+old, young, college, adult community*, adult living*, adults only*, adult park*
 
 ### Handicap/Disability
-disabled, handicapped 
+disabled, handicapped, able-bodied 
 
 ### Marital Status
 single, married, couple
