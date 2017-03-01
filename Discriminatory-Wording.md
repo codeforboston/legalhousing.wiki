@@ -325,3 +325,15 @@ Q: Is there anything the Equal Housing badge means in this case?
 Q: What are the limits of the language that you’re looking to search for? Just legal terms? Or coded language as well?
 AND what actions can you take for potential discrimination that falls into a questionable grey area?
 Q: Are we looking for one-offs or frequency of discrimination?
+
+
+------
+
+# The words with astrix relate to the following stuff
+
+*Senior housing may be exempt if:
+1) HUD has determined the housing is specifi cally designed for and occupied by elderly persons
+under a federal, state or local government program, or;
+2) It is occupied solely by persons who are 62 or older, or;
+3) It houses at least one person who is 55 or older in at least 80% of the occupied units, and adheres
+to a policy that demonstrates an intent to house persons who are 55 or older.
