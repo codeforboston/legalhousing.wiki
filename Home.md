@@ -8,4 +8,5 @@
 
 ## Other
 [Discriminatory Wording](https://github.com/codeforboston/legalhousing/wiki/Discriminatory-Wording)
+
 [Overinclusive Collected Discriminatory Wording](https://github.com/codeforboston/legalhousing/wiki/Overinclusive-Collected-Discriminatory-Wording)
