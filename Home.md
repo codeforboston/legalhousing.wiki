@@ -6,6 +6,10 @@
 ## Project
 [Project Plan](https://github.com/codeforboston/legalhousing/wiki/Project-Plan)
 
+[Project Structure](https://github.com/codeforboston/legalhousing/wiki/Project-Structure)
+
+
+
 ## Other
 [Discriminatory Wording](https://github.com/codeforboston/legalhousing/wiki/Discriminatory-Wording)
 
